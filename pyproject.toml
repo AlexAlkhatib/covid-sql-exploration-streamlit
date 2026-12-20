@@ -1,11 +1,13 @@
 [project]
-name = "blank-app-template"
+name = "covid-sql-exploration-streamlit"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Application Streamlit pour explorer les données COVID-19 (cas, décès, vaccination)."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "pandas>=2.2",
+    "numpy>=2.0",
 ]
 
 [tool.uv]

@@ -1,25 +1,22 @@
-# 🎈 Blank app template
+# 🦠 Covid-19 Data Exploration (Streamlit)
 
-A simple Streamlit app template for you to modify!
+Application Streamlit pour explorer les données COVID-19 : cas, décès et progression de la vaccination.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+Les datasets `CovidDeaths.csv` et `CovidVaccinations.csv` sont chargés automatiquement depuis GitHub (dépôt `AlexAlkhatib/covid-sql-exploration`). Aucune clé API n'est nécessaire.
 
-### How to run it on your own machine
+Application en ligne : https://covid-sql-exploration.streamlit.app
 
-Prerequisite: install `uv` if you don't already have it.
+## Lancer l'application en local
 
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+Dépendances : `streamlit`, `pandas`, `numpy` (voir `requirements.txt`).
 
-   ```
-   $ uv sync
-   ```
+## Déployer sur Streamlit Community Cloud
 
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+1. Pousser le projet sur GitHub.
+2. Sur Streamlit Community Cloud, créer une application avec `streamlit_app.py` comme fichier principal.
+3. Streamlit installe les dépendances depuis `requirements.txt`.
